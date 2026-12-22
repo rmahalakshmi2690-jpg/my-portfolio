@@ -220,3 +220,84 @@ footer {
     border-radius: 10px;
     margin-bottom:15px;
 }
+/* Hamburger Menu */
+
+.menu-btn {
+    display: none;
+    font-size: 25px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* Mobile Screen */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+}
+@media (max-width: 600px) {
+
+    .navbar {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .menu-btn {
+        display: block;
+        color: white;
+        cursor: pointer;
+    }
+
+    .navbar .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .navbar .nav-links.open {
+        display: flex;
+    }
+}
+/* Mobile Responsive Design */
+
+@media (max-width: 600px) {
+
+    .project-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .project-card {
+        width: 90%;
+        margin: 15px auto;
+    }
+
+    .project-card img {
+        width: 100%;
+        height: auto;
+    }
+
+}
